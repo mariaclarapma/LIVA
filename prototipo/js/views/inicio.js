@@ -23,7 +23,7 @@ export function montar(el) {
 <section style="max-width:1240px;margin:0 auto;padding:64px 24px 56px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
   <div style="flex:1 1 520px;min-width:0">
     <p style="display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:8px 14px;border-radius:999px;background:#fff;font-weight:700;font-size:14px;color:var(--roxo)"><span style="width:10px;height:10px;border-radius:50%;background:var(--laranja)"></span>Acolhimento digital em Libras, texto e voz</p>
-    <h1 class="display" style="margin:0;font-size:clamp(44px,6vw,82px);line-height:.98;letter-spacing:-2.5px;color:var(--roxo)">Você não está <span style="color:var(--magenta)">sozinha</span>. E não precisa contar tudo <span style="background:var(--laranja);color:var(--roxo);padding:0 12px;border-radius:18px">de uma vez</span>.</h1>
+    <h1 class="display" style="margin:0;font-size:clamp(44px,6vw,82px);line-height:.98;letter-spacing:-2.5px;color:var(--roxo)">Você não está <span style="color:var(--magenta)">sozinha</span>. A proteção começa na sua língua, <span style="background:var(--laranja);color:var(--roxo);padding:0 12px;border-radius:18px">Libras</span>.</h1>
     <p style="margin:26px 0 0;font-size:20px;line-height:1.55;max-width:560px;color:var(--texto-2)">A LIVA acolhe mulheres que sofreram violência digital, como vazamento de fotos, montagens falsas, chantagem e perseguição. Converse do seu jeito, organize suas provas e saia com um relatório pronto para a denúncia.</p>
     <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:34px">
       <a href="#/chat" class="btn btn-lg btn-laranja" style="min-height:58px">Converse conosco ${icone('seta', { size: 20, width: 2.4 })}</a>
